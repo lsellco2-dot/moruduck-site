@@ -91,6 +91,8 @@ dt{color:var(--muted);font-weight:700}
 dd{margin:0;overflow-wrap:anywhere}
 .note{font-size:13px;color:var(--muted);margin-top:28px}
 
+.evbar{display:block;text-decoration:none;background:linear-gradient(90deg,#ffd866,#ffb347);color:#1a1300;font-weight:700;font-size:14px;text-align:center;padding:10px 16px}
+.evbar:hover{filter:brightness(1.05)}
 footer{padding:30px 0 44px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{color:var(--muted)}
@@ -129,6 +131,7 @@ footer a{color:var(--muted)}
     </nav>
   </div>
 </header>
+<a class="evbar" href="event/launch/" data-i18n="evbar">幻想コア リリース記念イベント開催中 · 12月15日まで「広告削除」セール →</a>
 
 <div class="hero">
   <div class="wrap">
@@ -248,7 +251,8 @@ const T = {
     co_addr_t:"주소", co_addr:"부산광역시 부산진구 부전로96번길 7, 401-가11호 (우 47257)",
     co_mail_t:"문의",
     fan:"환상코어와 포켓메이트에는 상하이 앨리스 환악단의 「동방 Project」를 바탕으로 한 비공식 2차 창작 요소가 들어 있습니다.",
-    privacy:"포켓메이트 개인정보처리방침", privacy_tc:"환상코어 개인정보처리방침"
+    privacy:"포켓메이트 개인정보처리방침", privacy_tc:"환상코어 개인정보처리방침",
+    evbar:"환상코어 출시 기념 이벤트 진행 중 · 12월 15일까지 '광고 제거' 할인 →"
   },
   en: {
     nav_core:"Fantasy Core", nav_games:"Games", nav_company:"Company",
@@ -272,7 +276,8 @@ const T = {
     co_addr_t:"Address", co_addr:"401-Ga11, 7 Bujeon-ro 96beon-gil, Busanjin-gu, Busan 47257, Republic of Korea",
     co_mail_t:"Contact",
     fan:"Fantasy Core and Pocket Mate contain unofficial fan-made elements based on Touhou Project by Team Shanghai Alice.",
-    privacy:"Pocket Mate Privacy Policy", privacy_tc:"Fantasy Core Privacy Policy"
+    privacy:"Pocket Mate Privacy Policy", privacy_tc:"Fantasy Core Privacy Policy",
+    evbar:"Fantasy Core launch event · Remove Ads on sale until Dec 15 →"
   },
   ja: {
     nav_core:"幻想コア", nav_games:"ゲーム", nav_company:"会社情報",
@@ -296,7 +301,8 @@ const T = {
     co_addr_t:"所在地", co_addr:"401-Ga11, 7 Bujeon-ro 96beon-gil, Busanjin-gu, Busan 47257, Republic of Korea",
     co_mail_t:"お問い合わせ",
     fan:"幻想コアとポケットメイトには、上海アリス幻樂団「東方Project」を元にした非公式の二次創作要素が含まれています。",
-    privacy:"ポケットメイト プライバシーポリシー", privacy_tc:"幻想コア プライバシーポリシー"
+    privacy:"ポケットメイト プライバシーポリシー", privacy_tc:"幻想コア プライバシーポリシー",
+    evbar:"幻想コア リリース記念イベント開催中 · 12月15日まで「広告削除」セール →"
   }
 };
 function setLang(l){

@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>환상코어 출시 기념 이벤트 · Moruduck Games</title>
-<meta name="description" content="동방×메카 오토배틀 환상코어 출시 기념 이벤트 — 12월 15일까지 '광고 제거' 할인">
-<meta property="og:title" content="환상코어 출시 기념 이벤트">
-<meta property="og:description" content="동방×메카 오토배틀 · 12월 15일까지 '광고 제거' 할인">
+<title>幻想コア リリース記念イベント · Moruduck Games</title>
+<meta name="description" content="東方×メカのオートバトル『幻想コア』リリース記念イベント — 12月15日まで「広告削除」セール中">
+<meta property="og:title" content="幻想コア リリース記念イベント">
+<meta property="og:description" content="東方×メカのオートバトル · 12月15日まで「広告削除」セール中">
 <meta property="og:image" content="https://moruduck.com/event/launch/og.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -69,8 +69,8 @@ footer a{color:var(--muted)}
   <div class="wrap bar">
     <a class="logo" href="../../">Moruduck <span>Games</span></a>
     <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-lang="ko">한</button>
       <button type="button" data-lang="ja">日</button>
+      <button type="button" data-lang="ko">한</button>
       <button type="button" data-lang="en">EN</button>
       <button type="button" data-lang="zh-Hans">简</button>
       <button type="button" data-lang="zh-Hant">繁</button>
@@ -162,7 +162,7 @@ function pick(l){
   const two=low.slice(0,2); return T[two]?two:null;
 }
 function setLang(l){
-  l=pick(l)||"en";
+  l=pick(l)||"ja";
   document.documentElement.lang=l;
   document.title=T[l].title;
   document.querySelectorAll("[data-i18n]").forEach(el=>{const v=T[l][el.dataset.i18n]; if(v!=null) el.textContent=v;});
@@ -172,7 +172,7 @@ function setLang(l){
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
 let saved=null; try{saved=localStorage.getItem("lang")}catch(e){}
 const q=new URLSearchParams(location.search).get("lang");
-setLang(pick(q)||pick(saved)||pick(navigator.language)||"en");
+setLang(pick(q)||pick(saved)||pick(navigator.language)||"ja");
 </script>
 </body>
 </html>
