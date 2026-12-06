@@ -173,7 +173,7 @@ footer a{color:var(--muted)}
       <div class="step"><b data-i18n="s4_t">연구소와 성장</b><p data-i18n="s4_d">충전 정밀도와 기체를 강화하고, 도감과 훈장을 모아 다음 출격을 준비해요.</p></div>
     </div>
     <div class="soon"><span data-i18n="soon">Google Play와 App Store에서 받을 수 있어요. 소식은 X에서 알려 드려요.</span>
-      <a class="btn dark" href="https://x.com/moruduck" target="_blank" rel="noopener">X @moruduck</a>
+      <a class="btn dark" id="xlink" href="https://x.com/moruduck_kr" target="_blank" rel="noopener">X @moruduck_kr</a>
       <a class="btn" id="fcpage" href="fantasy-core/" data-i18n="fc_more">영상 · 소식 보기</a>
     </div>
   </div>
@@ -317,6 +317,9 @@ function setLang(l){
   // 환상코어 소개 페이지는 언어별로 따로 있다(한국어 · 일본어 · 영어)
   const fc=document.getElementById("fcpage");
   if(fc){ fc.href=(l==="ja")?"fantasy-core/ja/":(l==="en")?"fantasy-core/en/":"fantasy-core/"; }
+  // X 계정도 언어별(한국어 @moruduck_kr · 영어 @moruduck_en · 일본어 @moruduck)
+  const xl=document.getElementById("xlink");
+  if(xl){ const h=(l==="ja")?"moruduck":(l==="en")?"moruduck_en":"moruduck_kr"; xl.href="https://x.com/"+h; xl.textContent="X @"+h; }
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
   try{localStorage.setItem("lang",l)}catch(e){}
 }
