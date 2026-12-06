@@ -174,6 +174,7 @@ footer a{color:var(--muted)}
     </div>
     <div class="soon"><span data-i18n="soon">Google Play와 App Store에서 받을 수 있어요. 소식은 X에서 알려 드려요.</span>
       <a class="btn dark" href="https://x.com/moruduck" target="_blank" rel="noopener">X @moruduck</a>
+      <a class="btn" id="fcpage" href="fantasy-core/" data-i18n="fc_more">영상 · 소식 보기</a>
     </div>
   </div>
 </section>
@@ -243,7 +244,7 @@ const T = {
     s2_t:"코어가 부른 조종사", s2_d:"레이무, 마리사, 사쿠야, 요우무, 치르노, 사나에, 플랑드르, 코이시. 코어에 어울리는 조종사와 기체가 배정돼요.",
     s3_t:"자동 전투", s3_d:"출격하면 전투는 알아서 진행돼요. 스테이지를 돌파할수록 강한 적과 좋은 재료를 만나요. 최대 4배속.",
     s4_t:"연구소와 성장", s4_d:"충전 정밀도와 기체를 강화하고, 도감과 훈장을 모아 다음 출격을 준비해요.",
-    soon:"Google Play와 App Store에서 받을 수 있어요. 소식은 X에서 알려 드려요.",
+    soon:"Google Play와 App Store에서 받을 수 있어요. 소식은 X에서 알려 드려요.", fc_more:"영상 · 소식 보기",
     games_h:"출시한 게임", games_sub:"지금 Google Play에서 만날 수 있어요.",
     pm_tag:"출시 · Android", pm_h:"포켓메이트 (Pocket Mate)",
     pm_d:"먹이고 놀아 주며 돌보는 작은 친구. 다른 앱을 쓰는 동안에도 화면 위에서 함께해요.",
@@ -293,7 +294,7 @@ const T = {
     s2_t:"コアがパイロットを呼ぶ", s2_d:"霊夢、魔理沙、咲夜、妖夢、チルノ、早苗、フランドール、こいし。コアにふさわしいパイロットと機体が配属されます。",
     s3_t:"オートバトル", s3_d:"出撃すると戦闘は自動で進みます。先へ進むほど強い敵と良い素材が待っています。最大4倍速。",
     s4_t:"研究所で成長", s4_d:"チャージ精度と機体を強化し、図鑑と勲章を集めて次の出撃に備えましょう。",
-    soon:"Google Play と App Store で配信中です。最新情報は X でお知らせします。",
+    soon:"Google Play と App Store で配信中です。最新情報は X でお知らせします。", fc_more:"PV・お知らせを見る",
     games_h:"リリース済みのゲーム", games_sub:"Google Play で配信中です。",
     pm_tag:"配信中 · Android", pm_h:"ポケットメイト (Pocket Mate)",
     pm_d:"ごはんをあげて、遊んで、お世話する小さな友だち。ほかのアプリを使っている間も画面の上でいっしょです。",
@@ -314,6 +315,9 @@ function setLang(l){
     const v=T[l][el.dataset.i18n]; if(v!=null) el.textContent=v;
   });
   document.querySelectorAll("img.tcshot").forEach((im,i)=>{im.src="img/tc_"+l+"_"+(i+1)+".webp"});
+  // 환상코어 소개 페이지는 한국어·일본어만 있다(영어일 때는 버튼을 숨긴다)
+  const fc=document.getElementById("fcpage");
+  if(fc){ fc.style.display=(l==="en")?"none":""; fc.href=(l==="ja")?"fantasy-core/ja/":"fantasy-core/"; }
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
   try{localStorage.setItem("lang",l)}catch(e){}
 }
