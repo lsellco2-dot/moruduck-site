@@ -1,0 +1,25 @@
+{
+  "_설명": "환상코어 메시지함의 서버 공지(services/notices.gd가 앱을 켤 때 읽는다). id가 앱에 든 소식과 같으면 서버 것이 이긴다. min_build/max_build는 services/update_check.gd의 BUILD 기준(0 = 제한 없음). platform은 android 또는 ios(없으면 둘 다). popup을 true로 하면 업데이트한 뒤 한 번 알림창으로도 뜬다.",
+  "items": [
+    {
+      "id": 1030,
+      "kind": "patch",
+      "date": "2026-12-06",
+      "min_build": 30,
+      "title": {
+        "ko": "업데이트 내용 (1.0.6)",
+        "ja": "アップデート内容（1.0.6）",
+        "zh_CN": "更新内容（1.0.6）",
+        "zh_TW": "更新內容（1.0.6）",
+        "en": "Update Notes (1.0.6)"
+      },
+      "body": {
+        "ko": "[기체 도감]\n· 고급 · 희귀 기체 칸을 채우는 기준을 낮췄습니다. (1회 / 3회 / 5회)\n· 지금까지 쌓인 출격 기록은 새 기준으로 바로 반영됩니다.\n· 고급은 3번째, 희귀는 4번째 출격마다 가장 부족한 별의 기체가 나옵니다.\n\n[설정]\n· 「처음부터 다시」를 누르면 확인 창이 뜹니다.\n· 초기화한 진행은 7일 동안 설정에서 되돌릴 수 있습니다.\n\n[그 밖]\n· 새 버전 알림을 앱을 다시 열 때도 확인합니다.",
+        "ja": "【機体図鑑】\n· 高級・希少機体の枠を埋める基準を下げました。（1回 / 3回 / 5回）\n· これまでの出撃記録は、新しい基準ですぐに反映されます。\n· 高級は3回目、希少は4回目の出撃ごとに、いちばん足りない星の機体が出ます。\n\n【設定】\n· 「最初からやり直す」を押すと、確認画面が出るようになりました。\n· 初期化した進行は、7日間は設定から元に戻せます。\n\n【その他】\n· 新しいバージョンのお知らせを、アプリを開き直したときにも確認します。",
+        "zh_CN": "【机体图鉴】\n· 降低了填满优秀、稀有机体格子的标准。（1次 / 3次 / 5次）\n· 目前为止的出击记录会立即按新标准计算。\n· 优秀每第3次、稀有每第4次出击，会出现最缺的星级机体。\n\n【设置】\n· 点击「从头开始」时会弹出确认窗口。\n· 重置的进度可在7天内通过设置找回。\n\n【其他】\n· 重新打开应用时也会检查新版本通知。",
+        "zh_TW": "【機體圖鑑】\n· 降低了填滿優秀、稀有機體格子的標準。（1次 / 3次 / 5次）\n· 目前為止的出擊記錄會立即按新標準計算。\n· 優秀每第3次、稀有每第4次出擊，會出現最缺的星級機體。\n\n【設定】\n· 點擊「從頭開始」時會跳出確認視窗。\n· 重置的進度可在7天內透過設定找回。\n\n【其他】\n· 重新開啟應用程式時也會檢查新版本通知。",
+        "en": "[Frame Codex]\n· Lowered the requirements for filling Uncommon and Rare frame slots. (1 / 3 / 5 sorties)\n· Your sortie records so far count toward the new requirements right away.\n· Every 3rd Uncommon sortie and every 4th Rare sortie brings the star you are missing most.\n\n[Settings]\n· \"Start over\" now asks for confirmation.\n· Progress you reset can be restored from Settings for 7 days.\n\n[Other]\n· The game now also checks for a new version when you reopen the app."
+      }
+    }
+  ]
+}
