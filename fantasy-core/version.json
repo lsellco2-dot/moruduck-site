@@ -1,6 +1,6 @@
 {
   "_설명": "환상코어 업데이트 알림. latest가 게임 빌드 번호(services/update_check.gd BUILD)보다 크면 새 버전 창, min이 크면 강제 업데이트. 스토어 심사가 끝나 실제로 받을 수 있게 된 뒤에 올릴 것. note는 비워도 됨.",
   "android": {"latest": 28, "min": 0, "url": "https://play.google.com/store/apps/details?id=com.sdmobile.fantasyfleet"},
-  "ios": {"latest": 26, "min": 0, "url": "https://apps.apple.com/app/id6840665475"},
+  "ios": {"latest": 29, "min": 0, "url": "https://apps.apple.com/app/id6840665475"},
   "note": {"ko": "", "ja": "", "zh_CN": "", "zh_TW": "", "en": ""}
 }
