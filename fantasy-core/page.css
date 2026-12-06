@@ -24,8 +24,8 @@ header{position:sticky;top:0;z-index:10;background:rgba(7,18,58,.86);backdrop-fi
 nav{display:flex;align-items:center;gap:18px}
 nav a.n{color:#b9c6e6;text-decoration:none;font-size:14px;font-weight:700}
 nav a.n:hover{color:#fff}
-.lang{display:flex;border:1px solid rgba(255,255,255,.2);border-radius:999px;overflow:hidden}
-.lang a{color:#b9c6e6;font:700 12px/1 inherit;padding:7px 12px;text-decoration:none}
+.lang{display:flex;flex:0 0 auto;border:1px solid rgba(255,255,255,.2);border-radius:999px;overflow:hidden}
+.lang a{color:#b9c6e6;font:700 12px/1 inherit;padding:7px 10px;text-decoration:none;white-space:nowrap}
 .lang a[aria-current="page"]{background:#fff;color:var(--navy)}
 
 /* hero */

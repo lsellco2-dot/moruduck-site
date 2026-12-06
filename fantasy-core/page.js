@@ -1,12 +1,13 @@
 // 환상코어 소개 페이지의 「소식」 칸: 게임 메시지함과 같은 파일(notices.json)을 읽어 보여 준다.
-// 공지를 notices.json 한 곳에만 쓰면 게임과 이 페이지에 함께 뜬다. 언어는 <html lang>(ko · ja)을 따른다.
+// 공지를 notices.json 한 곳에만 쓰면 게임과 이 페이지에 함께 뜬다. 언어는 <html lang>(ko · ja · en)을 따른다.
 (function(){
   var box=document.getElementById("news-list");
   if(!box) return;
   var lang=document.documentElement.lang||"ko";
   var L={
     ko:{patch:"업데이트", notice:"공지", empty:"아직 올라온 소식이 없습니다.", more:"자세히 보기", android:"Android", ios:"iOS"},
-    ja:{patch:"アップデート", notice:"お知らせ", empty:"まだお知らせはありません。", more:"くわしく見る", android:"Android", ios:"iOS"}
+    ja:{patch:"アップデート", notice:"お知らせ", empty:"まだお知らせはありません。", more:"くわしく見る", android:"Android", ios:"iOS"},
+    en:{patch:"Update", notice:"Notice", empty:"No news yet.", more:"Read more", android:"Android", ios:"iOS"}
   }[lang]||{};
   function text(t){
     if(typeof t==="string") return t;

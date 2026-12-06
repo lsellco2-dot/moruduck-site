@@ -269,7 +269,7 @@ const T = {
     s2_t:"The core calls its pilot", s2_d:"Reimu, Marisa, Sakuya, Youmu, Cirno, Sanae, Flandre and Koishi. Each core is matched with a pilot and craft.",
     s3_t:"Auto battles", s3_d:"Once you launch, battles play out on their own. Push further to meet tougher foes and better materials. Up to 4x speed.",
     s4_t:"Lab & growth", s4_d:"Upgrade charge precision and your crafts, and collect codex entries and medals for the next sortie.",
-    soon:"Available on Google Play and the App Store. Follow us on X for news.",
+    soon:"Available on Google Play and the App Store. Follow us on X for news.", fc_more:"Trailers & news",
     games_h:"Released", games_sub:"Available now on Google Play.",
     pm_tag:"Released · Android", pm_h:"Pocket Mate",
     pm_d:"Feed, play with and care for a tiny companion who stays on your screen even while you use other apps.",
@@ -315,9 +315,9 @@ function setLang(l){
     const v=T[l][el.dataset.i18n]; if(v!=null) el.textContent=v;
   });
   document.querySelectorAll("img.tcshot").forEach((im,i)=>{im.src="img/tc_"+l+"_"+(i+1)+".webp"});
-  // 환상코어 소개 페이지는 한국어·일본어만 있다(영어일 때는 버튼을 숨긴다)
+  // 환상코어 소개 페이지는 언어별로 따로 있다(한국어 · 일본어 · 영어)
   const fc=document.getElementById("fcpage");
-  if(fc){ fc.style.display=(l==="en")?"none":""; fc.href=(l==="ja")?"fantasy-core/ja/":"fantasy-core/"; }
+  if(fc){ fc.href=(l==="ja")?"fantasy-core/ja/":(l==="en")?"fantasy-core/en/":"fantasy-core/"; }
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
   try{localStorage.setItem("lang",l)}catch(e){}
 }
