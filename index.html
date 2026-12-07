@@ -115,6 +115,16 @@ footer a{color:var(--muted)}
   section{padding:52px 0}
 }
 </style>
+<!-- X conversion tracking base code (유럽 시간대 브라우저에서는 불러오지 않음) -->
+<script>
+if(!/^Europe\//.test((Intl.DateTimeFormat().resolvedOptions().timeZone)||'')){
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rm66v');
+}
+</script>
+<!-- End X conversion tracking base code -->
 </head>
 <body>
 <header>
@@ -225,7 +235,8 @@ footer a{color:var(--muted)}
     <span>© 2026 Moruduck Games</span>
     <span>
       <a href="legal/fantasy-fleet/privacy.html" data-i18n="privacy_tc">환상코어 개인정보처리방침</a> ·
-      <a href="legal/mobile-pet/privacy.html" data-i18n="privacy">포켓메이트 개인정보처리방침</a>
+      <a href="legal/mobile-pet/privacy.html" data-i18n="privacy">포켓메이트 개인정보처리방침</a> ·
+      <a href="legal/website-privacy.html" data-i18n="site_privacy">웹사이트 방문 측정 안내</a>
     </span>
   </div>
 </footer>
@@ -254,7 +265,7 @@ const T = {
     co_addr_t:"주소", co_addr:"부산광역시 부산진구 부전로96번길 7, 401-가11호 (우 47257)",
     co_mail_t:"문의",
     fan:"환상코어와 포켓메이트에는 상하이 앨리스 환악단의 「동방 Project」를 바탕으로 한 비공식 2차 창작 요소가 들어 있습니다.",
-    privacy:"포켓메이트 개인정보처리방침", privacy_tc:"환상코어 개인정보처리방침",
+    privacy:"포켓메이트 개인정보처리방침", privacy_tc:"환상코어 개인정보처리방침", site_privacy:"웹사이트 방문 측정 안내",
     evbar:"환상코어 출시 기념 이벤트 진행 중 · 12월 15일까지 '광고 제거' 할인 →"
   },
   en: {
@@ -279,7 +290,7 @@ const T = {
     co_addr_t:"Address", co_addr:"401-Ga11, 7 Bujeon-ro 96beon-gil, Busanjin-gu, Busan 47257, Republic of Korea",
     co_mail_t:"Contact",
     fan:"Fantasy Core and Pocket Mate contain unofficial fan-made elements based on Touhou Project by Team Shanghai Alice.",
-    privacy:"Pocket Mate Privacy Policy", privacy_tc:"Fantasy Core Privacy Policy",
+    privacy:"Pocket Mate Privacy Policy", privacy_tc:"Fantasy Core Privacy Policy", site_privacy:"Website Privacy",
     evbar:"Fantasy Core launch event · Remove Ads on sale until Dec 15 →"
   },
   ja: {
@@ -304,7 +315,7 @@ const T = {
     co_addr_t:"所在地", co_addr:"401-Ga11, 7 Bujeon-ro 96beon-gil, Busanjin-gu, Busan 47257, Republic of Korea",
     co_mail_t:"お問い合わせ",
     fan:"幻想コアとポケットメイトには、上海アリス幻樂団「東方Project」を元にした非公式の二次創作要素が含まれています。",
-    privacy:"ポケットメイト プライバシーポリシー", privacy_tc:"幻想コア プライバシーポリシー",
+    privacy:"ポケットメイト プライバシーポリシー", privacy_tc:"幻想コア プライバシーポリシー", site_privacy:"ウェブサイトの計測について",
     evbar:"幻想コア リリース記念イベント開催中 · 12月15日まで「広告削除」セール →"
   }
 };
